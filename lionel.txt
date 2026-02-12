@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>5 Meses Juntos 💖</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        overflow: hidden;
+        background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+    }
+
+    h1 {
+        font-size: 3em;
+        color: white;
+        text-shadow: 2px 2px 10px red;
+        animation: latido 1.5s infinite;
+    }
+
+    #contador {
+        font-size: 1.5em;
+        color: white;
+        margin-top: 15px;
+        text-shadow: 1px 1px 5px black;
+    }
+
+    @keyframes latido {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+        100% { transform: scale(1); }
+    }
+
+    .flotante {
+        position: absolute;
+        font-size: 2rem;
+        animation: flotar 10s linear infinite;
+    }
+
+    @keyframes flotar {
+        0% { transform: translateY(100vh); opacity: 1; }
+        100% { transform: translateY(-10vh); opacity: 0; }
+    }
+</style>
+</head>
+
+<body>
+
+<h1>🌷 Te amo nubecita ☁️💖</h1>
+<div id="contador"></div>
+
+<!-- Música -->
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/6VZc6lSg-8Y?autoplay=1&loop=1&playlist=6VZc6lSg-8Y"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+<script>
+    // 4 de octubre de 2025
+    const fechaInicio = new Date(2025, 9, 4);
+
+    function actualizarContador() {
+        const hoy = new Date();
+
+        let años = hoy.getFullYear() - fechaInicio.getFullYear();
+        let meses = hoy.getMonth() - fechaInicio.getMonth();
+        let dias = hoy.getDate() - fechaInicio.getDate();
+
+        if (dias < 0) {
+            meses--;
+            const mesAnterior = new Date(hoy.getFullYear(), hoy.getMonth(), 0);
+            dias
